@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-chroma
+requests
+python-dotenv
+chromadb
+importlib-metadata>=4.11
+fastapi
+uvicorn
+streamlit

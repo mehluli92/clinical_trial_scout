@@ -1,0 +1,81 @@
+# =====================
+# OS-specific junk
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Python build artifacts
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# =====================
+# Packaging / distribution
+# =====================
+dist/
+build/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# =====================
+# Virtual environments
+# =====================
+.venv/
+venv/
+env/
+
+# =====================
+# Tool caches
+# =====================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# =====================
+# Editors / IDEs
+# =====================
+.vscode/
+.idea/
+*.code-workspace
+
+# =====================
+# Streamlit
+# =====================
+.streamlit/
+
+# =====================
+# App data & local DBs
+# =====================
+# Chroma persistent storage (local-only; don’t push)
+chroma_db/
+# Generic local data folders
+data/
+tmp/
+temp/
+
+# =====================
+# Environment files
+# =====================
+.env
+.env.*
+
+# =====================
+# Notebooks
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
